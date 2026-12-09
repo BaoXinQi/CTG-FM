@@ -2,6 +2,16 @@
 
 CTG-FM is a 263,016-parameter encoder for intrapartum cardiotocography. It takes synchronized fetal heart rate (FHR) and uterine activity (TOCO) sampled at 1 Hz and produces a 96-dimensional vector for each 16-second interval. These vectors can be pooled to represent a recording or used in sequence for tasks such as deceleration localization. The checkpoints contain the pretrained encoder weights. Predicting an outcome or detecting an event requires a task-specific head.
 
+## Paper
+
+Xinqi Bao, Max Gordon, Sophia Brismar Wendel, and Saikat Chatterjee. *CTG-FM: A Foundation Model for Intrapartum Cardiotocography Analysis*. [arXiv:2612.12089](https://arxiv.org/abs/2612.12089), 2026.
+
+## Model license
+
+Both pretrained checkpoints in `models/` are licensed under [CC BY-NC 4.0](LICENSE). You may use, fine-tune, and share the weights for noncommercial purposes. When sharing the weights or a fine-tuned version, credit the CTG-FM authors, link to the license, and indicate any changes.
+
+Commercial use requires a separate license. For inquiries, contact [Xinqi Bao](mailto:xba@kth.se).
+
 ## Choose a checkpoint
 
 | PyTorch weights | Pretraining recordings | Use in the study |
